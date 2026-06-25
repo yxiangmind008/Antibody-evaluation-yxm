@@ -147,7 +147,7 @@ Antibody-evaluation-yxm/
 
 如需在论文或报告中引用本工具，建议格式：
 
-> Yxm, V. (2026). *Antibody Evaluation Pipeline: Theoretical Assessment and Ranking of Antibody Drug Candidates*. GitHub. https://github.com/Vector-yxm/Antibody-evaluation-yxm
+> Yxm, V. (2026). *Antibody Evaluation Pipeline: Theoretical Assessment and Ranking of Antibody Drug Candidates*. GitHub. https://github.com/yxiangmind008/Antibody-evaluation-yxm
 
 ---
 
