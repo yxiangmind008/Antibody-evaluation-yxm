@@ -1,4 +1,4 @@
-# Antibody Evaluation — 抗体候选物理论评估与排序
+# Antibody Evaluation — 抗体理论评估与排序
 
 **Author**: Vector-yxm
 
